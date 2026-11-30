@@ -27,7 +27,7 @@ const tab = TABS.find(t => t.id === document.body.dataset.tab);
 initShell(tab.id);
 document.title = `${tab.label} · ${SITE.title}`;
 const d = DETAILS[tab.id] || { plan: [], inputs: [] };
-const related = TABS.filter(t => t.id !== tab.id)
+const related = TABS.filter(t => t.id !== tab.id && t.step)
   .map(t => `<li><a href="${t.href}">${t.label}</a> <span class="badge ${t.status}">${STATUS_LABEL[t.status]}</span></li>`).join('');
 
 document.getElementById('content').innerHTML = `

@@ -50,7 +50,8 @@ img { max-width: 100%; }
 .burger { display: none; }
 .drawer { display: none; }
 
-@media (max-width: 1060px) {
+/* six tabs need ~1200px; below that the menu collapses into the burger */
+@media (max-width: 1200px) {
   .bar { grid-template-columns: 1fr auto 1fr; }
   .nav { display: none; }
   .crest { grid-column: 2; width: 58px; height: 58px; }
@@ -252,3 +253,68 @@ img { max-width: 100%; }
 .site-footer a:hover { color: var(--accent); }
 .footer-legal { margin-top: 40px; padding-top: 18px; border-top: 1px solid #1d1d22; font-size: 12px; color: #6f6f7a; }
 @media (max-width: 860px) { .footer-grid { grid-template-columns: 1fr; } }
+
+/* ---------- blog ---------- */
+.post-tag { display: inline-block; font: 600 12px/1 var(--body); letter-spacing: .12em; text-transform: uppercase;
+  color: var(--accent-ink); background: var(--accent); padding: 6px 9px; margin-bottom: 16px; }
+.banner .sub .badge { align-self: center; }
+.post { max-width: 760px; padding-top: 56px; padding-bottom: 32px; font-size: 18px; line-height: 1.7; color: #1d1d22; }
+.post > :first-child { margin-top: 0; }
+.post p { margin: 0 0 1.2em; }
+.post h2 { font: 800 38px/1 var(--display); text-transform: uppercase; margin: 2em 0 .6em; color: var(--ink); }
+.post h3 { font: 700 26px/1.05 var(--display); text-transform: uppercase; margin: 1.8em 0 .5em; }
+.post h4 { font: 700 20px/1.1 var(--display); text-transform: uppercase; letter-spacing: .03em; margin: 1.6em 0 .4em; }
+.post a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 3px;
+  text-underline-offset: 3px; }
+.post a:hover { background: var(--accent); }
+.post strong { font-weight: 700; color: var(--ink); }
+.post ul, .post ol { margin: 0 0 1.3em; padding-left: 1.3em; }
+.post li { margin: .3em 0; }
+.post li::marker { color: var(--muted); font-weight: 700; }
+.post blockquote { margin: 1.8em 0; padding: 4px 0 4px 26px; border-left: 6px solid var(--accent);
+  font: 700 30px/1.15 var(--display); text-transform: uppercase; color: var(--ink); }
+.post blockquote p { margin: 0; }
+.post figure { margin: 2.2em 0; }
+.post figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+.post figcaption { font-size: 13.5px; line-height: 1.5; color: var(--muted); margin-top: 10px; padding-left: 12px;
+  border-left: 3px solid var(--accent); }
+.post img { max-width: 100%; height: auto; }
+.post hr { border: 0; border-top: 3px solid #000; margin: 2.4em 0; }
+.post code { font: 14.5px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--surface); padding: 2px 5px; }
+.post pre { background: #0d0d12; color: #e6e6ee; padding: 18px 20px; overflow-x: auto; margin: 1.6em 0; }
+.post pre code { background: none; padding: 0; color: inherit; }
+.post .table-wrap { overflow-x: auto; margin: 1.6em 0; }
+.post table { border-collapse: collapse; width: 100%; font-size: 15px; line-height: 1.45; }
+.post th { text-align: left; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
+  padding: 8px 12px 8px 0; border-bottom: 3px solid #000; }
+.post td { padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.post iframe { width: 100%; border: 1px solid var(--line); margin: 1.6em 0; }
+.post-nav { max-width: 760px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding-bottom: 88px; }
+.post-nav a { text-decoration: none; border-top: 3px solid #000; padding-top: 12px; }
+.post-nav a span { display: block; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.post-nav a b { font: 700 20px/1.1 var(--display); text-transform: uppercase; }
+.post-nav a:hover b { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 3px; }
+.post-nav .older { grid-column: 2; text-align: right; }
+.post-nav .all { grid-column: 1 / -1; border-top: 1px solid var(--line); font: 700 16px/1 var(--display); text-transform: uppercase;
+  letter-spacing: .08em; padding-top: 16px; }
+.post-nav .all::before { content: "← "; }
+.blog-index { padding-top: 56px; padding-bottom: 96px; }
+.post-list { list-style: none; margin: 0; padding: 0; border-top: 3px solid #000; }
+.post-list li { border-bottom: 1px solid var(--line); }
+.post-list a { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 32px; padding: 28px 0; text-decoration: none; }
+.post-list .when { font-size: 14px; font-weight: 600; color: var(--ink2); }
+.post-list .when span { display: block; font-weight: 400; color: var(--muted); font-size: 13px; margin-top: 4px; }
+.post-list .what .post-tag { margin: 0 8px 10px 0; padding: 5px 8px; font-size: 11px; }
+.post-list h2 { font: 800 clamp(28px, 3vw, 40px)/1 var(--display); text-transform: uppercase; margin: 0 0 8px; }
+.post-list p { margin: 0; color: var(--ink2); max-width: 70ch; }
+.post-list a:hover h2 { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 4px;
+  text-underline-offset: 4px; }
+.post-empty { color: var(--muted); font-size: 16px; border-top: 3px solid #000; padding-top: 20px; }
+@media (max-width: 680px) {
+  .post { font-size: 17px; padding-top: 36px; }
+  .post h2 { font-size: 30px; }
+  .post blockquote { font-size: 24px; }
+  .post-list a { grid-template-columns: 1fr; gap: 8px; }
+  .post-nav { grid-template-columns: 1fr; }
+  .post-nav .older { grid-column: 1; text-align: left; }
+}
