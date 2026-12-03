@@ -1,4 +1,42 @@
-.DS_Store
-.ipynb_checkpoints/
+# ---- local only: never commit (the repository is public) ----
+# A leading / matches at the repository root only, so docs/assets/ (the website's CSS/JS) is still committed.
+# (git has no end-of-line comments: keep every comment on its own line.)
+
+# scraped Opta event data (Scoresway) - not redistributable
+/data/
+# club logos and player headshots - third-party images
+/assets/
+# snapshots, change notes, report archive, previews
+/outputs/
+# download code stays private
+/scoresway_app/
+/scoresway_app.zip
+# old layout, kept until you delete it
+/MoP/
+/site/
+/PyProject/
+/PyCharmHome/
+/Claude outputs/
+*.parquet
+*.pkl
+preview_*.html
+preview_*.png
+
+# documents and drafts
+*.pdf
+*.docx
+*.pages
+~$*
+docs/blog/drafts/
+Untitled*.ipynb
+
+# Python, Jupyter, editors
+.venv/
 __pycache__/
-blog/drafts/
+*.pyc
+*.egg-info/
+build/
+.ipynb_checkpoints/
+.idea/
+.DS_Store
+.Rhistory

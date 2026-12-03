@@ -1,0 +1,4 @@
+# Notebook outputs (tables, charts) can contain event data: strip them when committing.
+# Needs `nbstripout --install` once per clone (see README); scripts/check_commit.py double-checks before each push.
+*.ipynb filter=nbstripout
+*.ipynb diff=ipynb

@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fmptool"
+version = "0.1.0"
+description = "Inter 2027/28 decision tool: a game model (Model of Play) from Opta-format event data, and more."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "pyarrow>=14.0",       # reads the per-match parquet files (fmptool.common.pqlite is the fallback)
+    "matplotlib>=3.7",
+    "mplsoccer>=1.2",      # static Opta pitch plots
+    "plotly>=5.18",        # interactive plots
+    "pillow>=10",          # headshots in the report
+]
+
+[project.optional-dependencies]
+notebooks = [
+    "jupyterlab>=4.0",     # also brings jinja2, needed by pandas Styler (display.show_table)
+    "ipykernel>=6.25",
+    "nbformat>=5.9",       # plotly needs it to render inside notebooks
+    "nbstripout>=0.7",     # strips notebook outputs on commit (see README)
+]
+
+[tool.setuptools.packages.find]
+include = ["fmptool*"]
+
+[tool.setuptools.package-data]
+"fmptool.gamemodel" = ["role_names.json"]
+
+[tool.ruff]
+line-length = 120
