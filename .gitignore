@@ -11,9 +11,7 @@
 # download code stays private
 /scoresway_app/
 /scoresway_app.zip
-# old layout, kept until you delete it
-/MoP/
-/site/
+# other local folders (side projects, editor and app files)
 /PyProject/
 /PyCharmHome/
 /Claude outputs/
